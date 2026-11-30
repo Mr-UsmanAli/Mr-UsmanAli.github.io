@@ -7,7 +7,7 @@ document.documentElement.classList.add('has-js');
     return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
   }
   function currentTheme() {
-    return root.getAttribute('data-theme') || 'dark';
+    return root.getAttribute('data-theme') || 'light';
   }
   function syncToggle(btn) {
     if (!btn) return;

@@ -2,8 +2,8 @@
    Dark academic/futuristic, research-lab aesthetic.
    Typography: Newsreader (display) / IBM Plex Sans (body) / IBM Plex Mono (labels, data) */
 
-:root {
-  /* dark is the flagship identity of this site */
+:root[data-theme="dark"] {
+  /* dark theme (opt-in via toggle) */
   /* palette: navy academic */
   --bg: #0b0f17;
   --bg-alt: #0f1420;
@@ -18,12 +18,10 @@
   --accent-dim: rgba(143, 176, 224, .12);
   --accent-ink: #0b1424;
   --accent-2: #c9a66b;
-  --radius: 4px;
-  --max: 760px;
-  --wide: 1120px;
 }
 
-:root[data-theme="light"] {
+:root {
+  /* light is the default theme */
   --bg: #fafaf8;
   --bg-alt: #f2f2ee;
   --surface: #ffffff;
@@ -37,6 +35,9 @@
   --accent-dim: rgba(31, 58, 104, .07);
   --accent-ink: #ffffff;
   --accent-2: #8a6a3b;
+  --radius: 4px;
+  --max: 760px;
+  --wide: 1120px;
 }
 
 * { box-sizing: border-box; }
