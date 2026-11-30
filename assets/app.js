@@ -68,8 +68,8 @@ document.documentElement.classList.add('has-js');
     }
   }
 
-  const accentColor = () => getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#35e0c9';
-  const lineColor = () => getComputedStyle(document.documentElement).getPropertyValue('--line-2').trim() || '#24303d';
+  const accentColor = () => getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#8fb0e0';
+  const lineColor = () => getComputedStyle(document.documentElement).getPropertyValue('--line-2').trim() || '#2d3649';
 
   let t = 0;
   function draw() {
